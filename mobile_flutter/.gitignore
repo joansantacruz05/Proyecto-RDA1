@@ -1,0 +1,13 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.packages
+build/
+android/.gradle/
+android/app/build/
+android/local.properties
+ios/.symlinks/
+*.apk
+*.aab
+.env
